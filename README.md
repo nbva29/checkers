@@ -1,38 +1,57 @@
-# checkers
+# Сheckers
+Браузерная игра для двух игроков с классическим игровым полем 8×8.
 
-This template should help get you started developing with Vue 3 in Vite.
+Игроки по очереди выбирают шашки, совершают ходы по диагонали и могут брать фигуры соперника. Интерфейс отображает текущего игрока, доступные клетки и количество взятых шашек.
 
-## Recommended IDE Setup
+<p align="center">
+  <img src="./public/readme/checkers.png" width="100%" />
+</p>
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 🛠️ Используемые технологии
 
-## Recommended Browser Setup
+* **Vue 3**;
+* **Vite**;
+* **Pinia** — управление состоянием приложения;
+* **Less** — стилизация интерфейса;
+* **Vite Plugin Vue Devtools** — отладка приложения.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 📥 Установка
 
-## Customize configuration
+Клонируйте репозиторий:
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+```bash
+git clone https://github.com/nbva29/checkers.git
+```
 
-## Project Setup
+Установите зависимости:
 
-```sh
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+## ▶️ Запуск в режиме разработки
 
-```sh
+```bash
 npm run dev
 ```
+После запуска приложение будет доступно по адресу:
 
-### Compile and Minify for Production
-
-```sh
-npm run build
+```text
+http://localhost:3000
 ```
+
+## 🎲 Как играть
+
+1. 👤 Откройте приложение в браузере.
+2. ♟️ Нажмите на шашку текущего игрока.
+3. 🟢 Доступные для хода клетки подсветятся зелёным цветом.
+4. 🎯 Нажмите на одну из подсвеченных клеток, чтобы сделать ход.
+5. ⚔️ Если ход предусматривает взятие, шашка соперника будет удалена с поля.
+6. 📊 Количество взятых шашек будет отображено в счёте игрока.
+7. 🔄 После завершения хода управление переходит другому игроку.
+
+Белые шашки ходят вверх по игровому полю, а чёрные — вниз.
+
+Текущий игрок отмечается надписью: Ваш ход
+
+
